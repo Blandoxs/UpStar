@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@theme {
+  --color-pastel-blue: #e0f2fe;
+  --color-pastel-purple: #f3e8ff;
+  --color-pastel-mint: #ecfdf5;
+  --color-accent-primary: #8b5cf6; /* Lavanda intenso */
+}
+
+@layer base {
+  :root {
+    --bg-main: #ffffff;
+    --text-main: #1f2937;
+    --card-bg: #f9fafb;
+    --border-color: #e5e7eb;
+  }
+
+  .dark {
+    --bg-main: #0f172a;
+    --text-main: #f8fafc;
+    --card-bg: #1e293b;
+    --border-color: #334155;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
